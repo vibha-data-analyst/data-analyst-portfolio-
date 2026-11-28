@@ -15,6 +15,16 @@ An interactive dashboard was created to present key performance indicators (KPIs
 - Explore churn patterns by payment method and customer demographics.
 - Present insights through a Tableau dashboard.
 
+## Problem Statement
+
+Customer churn is a major challenge for telecommunications companies because losing customers can affect revenue and business growth.
+
+The company needs to understand why customers leave and identify the customer groups with higher churn rates.
+
+This analysis focuses on examining customer churn patterns across contract types, internet services, monthly charges, tenure, payment methods, and customer demographics.
+
+The objective is to identify important churn trends and provide data-driven recommendations that can help improve customer retention.
+
 ## Tools Used
 
 - Tableau Public
