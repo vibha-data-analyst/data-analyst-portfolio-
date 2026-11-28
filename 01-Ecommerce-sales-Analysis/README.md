@@ -184,7 +184,7 @@ Overall, this project demonstrates how data analysis and visualization can trans
 
 The project repository contains the following files:
 
-- **Dashboard.pdf** – [view Dashboard](./Dashboard .pdf)
+- **Dashboard.pdf** – [view Ecommerce Sales Analysis Dashboard](./Dashboard.pdf)
 - **README.md** – Project overview, methodology, findings, recommendations, and conclusion.
 
 ## 16. References
