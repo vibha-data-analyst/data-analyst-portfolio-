@@ -1,4 +1,4 @@
-# Telecom Customer Churn Analysis
+**Telecom Customer Churn Analysis - Case Study**
 
 ## Project Overview
 
@@ -60,6 +60,22 @@ The following visualizations were created in Tableau:
 - Two-year contracts have the lowest churn rate at 2.83%.
 - Electronic check users account for the largest number of churned customers among the payment methods shown in the dashboard.
 - The dashboard helps compare churn patterns across customer groups and service categories.
+
+  ## Recommendations
+
+Based on the findings of the analysis, the following recommendations are suggested:
+
+1. **Improve Month-to-Month Customer Retention:** Since month-to-month contracts have the highest churn rate of 42.71%, the company should introduce customer retention offers, loyalty benefits, and incentives to encourage customers to continue their subscriptions.
+
+2. **Promote Long-Term Contracts:** The company can encourage customers to choose one-year and two-year contracts by offering suitable discounts and additional benefits.
+
+3. **Review Electronic Check Payments:** Since electronic check users account for the largest number of churned customers among the payment methods shown, the company should review their payment experience and explore ways to improve convenience.
+
+4. **Monitor Customer Churn Patterns:** The company should regularly monitor churn across internet services, monthly charges, tenure, and customer demographics to identify customer groups that may need additional support.
+
+5. **Strengthen Customer Retention Strategies:** The company should use the insights from this analysis to improve customer satisfaction, address customer concerns, and reduce customer churn.
+
+These recommendations can help the company improve customer retention and make better data-driven business decisions.
 
 ## Conclusion
 
