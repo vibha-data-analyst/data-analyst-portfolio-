@@ -1,4 +1,4 @@
-**Customer Shopping Behaviour Analysis - case study** 
+**Customer Shopping Behaviour Analysis - Case Study** 
 
 1. Project Overview
 
