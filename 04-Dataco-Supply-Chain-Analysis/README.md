@@ -174,6 +174,12 @@ The dataset's late delivery risk indicator was analyzed using distinct order cou
 
 Risk 1 represents orders flagged with late delivery risk in the dataset. It should not be interpreted as a separate confirmation of actual late delivery.
 
+**Important Note:**
+Late Delivery Status and Late Delivery Risk are two different measures.
+Late Delivery Status represents the delivery status recorded in the dataset.
+Late Delivery Risk represents orders flagged with a potential late delivery risk.
+Risk 1 should not be interpreted as confirmation of actual late delivery.
+
 ### 9.8 Shipping Mode Analysis
 
 The analysis compared sales across different shipping modes.
@@ -186,8 +192,14 @@ The analysis compared sales across different shipping modes.
 
 Monthly sales and profit were analyzed to understand changes in business performance throughout the year.
 
-The analysis helps identify monthly variations and supports better sales and financial planning.
+**Key Findings:**
 
+- January recorded the highest monthly sales, approximately 3.46 million.
+- December recorded the lowest monthly sales, approximately 2.60 million.
+- January generated the highest monthly profit, approximately 367,127.
+- December recorded the lowest monthly profit, approximately 281,482.
+
+These findings highlight monthly variations in sales and profitability and can support better financial planning and business decisions.
 ## 10. Business Insights
 
 The analysis provides the following business insights:
@@ -213,7 +225,7 @@ Sales strategies can be strengthened in high-performing regions such as Western 
 
 ### 11.3 Maintain Popular Product Availability
 
-Businesses should monitor demand for high-performing products and maintain sufficient stock to support customer demand.
+Businesses should monitor demand for high-performing products and use sales trends to support product availability planning. This can help businesses respond to customer demand and improve product planning.
 
 ### 11.4 Review Shipping Performance
 
