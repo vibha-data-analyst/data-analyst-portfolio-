@@ -185,6 +185,7 @@ Overall, this project demonstrates how data analysis and visualization can trans
 The project repository contains the following files:
 
 - **Dashboard.pdf** – [view Ecommerce Sales Analysis Dashboard](./Dashboard.pdf)
+- **Interactive Tableau Dashboard:** - [view Dashboard on tableau Public](https://public.tableau.com:9443/views/E-commerceSalesPerformanceDashboard_17959309618260/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **README.md** – Project overview, methodology, findings, recommendations, and conclusion.
 
 ## 16. References
