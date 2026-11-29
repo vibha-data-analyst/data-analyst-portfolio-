@@ -274,5 +274,4 @@ Completed
 ## 16. Author
 
 **Vibha**
-
 Aspiring Data Analyst
