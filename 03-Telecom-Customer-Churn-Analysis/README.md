@@ -25,6 +25,23 @@ This analysis focuses on examining customer churn patterns across contract types
 
 The objective is to identify important churn trends and provide data-driven recommendations that can help improve customer retention.
 
+## Dataset Description
+
+The project uses the Telco Customer Churn Dataset, which contains customer information and details about their subscriptions and services.
+
+The dataset includes information related to:
+
+- Customer demographics
+- Contract types
+- Internet services
+- Monthly charges
+- Customer tenure
+- Payment methods
+- Partner and dependents
+- Customer churn status
+
+The dataset was used to analyze customer churn patterns and identify the factors associated with customer retention and customer loss.
+
 ## Tools Used
 
 - Tableau Public
@@ -38,6 +55,18 @@ The objective is to identify important churn trends and provide data-driven reco
 | Churned Customers | 1,869 |
 | Churn Rate | 26.54% |
 | Average Monthly Charges | 64.76 |
+
+## Analysis Methodology
+
+The analysis was performed using Tableau Public to understand customer churn patterns.
+
+The following steps were carried out:
+
+1. **Data Understanding:** Examined the customer dataset and identified the important fields required for analysis.
+2. **KPI Analysis:** Calculated Total Customers, Churned Customers, Churn Rate, and Average Monthly Charges.
+3. **Customer Segmentation:** Analyzed churn across contract types, internet services, tenure, payment methods, gender, senior citizen status, partners, and dependents.
+4. **Data Visualization:** Created charts to compare churn patterns across different customer groups.
+5. **Dashboard Creation:** Combined the visualizations into a Tableau dashboard to present the findings clearly.
 
 ## Data Analysis
 
