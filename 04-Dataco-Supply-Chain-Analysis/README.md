@@ -252,7 +252,6 @@ Overall, this project demonstrates how SQL-based analysis and Tableau dashboards
 ## 14. Project Files
 
 - **Dashboard.pdf** – [view Dataco Supply Chain Analysis ](./Dashboard.pdf)
-- **Interactive Tableau Dashboard:** - [view Dashboard on tableau Public](https://public.tableau.com:9443/views/Datacosupplychain_17957966577930/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **SQL_Queries.sql** – SQL queries used for data analysis.
 - **README.md** – Complete project case study, including objectives, methodology, findings, recommendations, and conclusion.
 
